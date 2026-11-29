@@ -1,0 +1,54 @@
+{
+  "app": "The Daily Drop",
+  "date": "2026-11-29",
+  "season": "Autumn",
+  "hemisphere": "Northern",
+  "title": "Golden Leaf Midday Glow",
+  "oils": [
+    "Mandarin (Citrus reticulata)",
+    "Bergamot (Citrus bergamia)",
+    "Coriander Seed (Coriandrum sativum)"
+  ],
+  "formats": {
+    "diffuser": {
+      "drops": {
+        "Mandarin": 4,
+        "Bergamot": 2,
+        "Coriander Seed": 1
+      },
+      "notes": "Run 20–30 min at midday to brighten the room without overwhelming it."
+    },
+    "roller": {
+      "size_ml": 10,
+      "dilution_percent": 2,
+      "drops": {
+        "Mandarin": 6,
+        "Bergamot": 4,
+        "Coriander Seed": 2
+      },
+      "carrier": "fractionated coconut or jojoba"
+    },
+    "spray_optional": {
+      "size_ml": 30,
+      "drops": {
+        "Mandarin": 8,
+        "Bergamot": 5,
+        "Coriander Seed": 3
+      },
+      "base": "distilled water + 95% ethanol",
+      "note": "Shake well before each mist; avoid spraying near faces or pets."
+    }
+  },
+  "why_it_works": "Soft citrus lifts the mood while a hint of warm coriander adds a grounded, autumnal spark—sunny without being sharp.",
+  "safety": [
+    "Patch test; dilute for skin.",
+    "Avoid eyes/mucosa; keep from children & pets.",
+    "Do not ingest oils.",
+    "Consult a professional if pregnant, nursing, or under care."
+  ],
+  "tags": [
+    "Season:Autumn",
+    "Mood:Uplifting",
+    "Use:Midday reset"
+  ]
+}
