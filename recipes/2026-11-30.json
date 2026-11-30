@@ -1,0 +1,54 @@
+{
+  "app": "The Daily Drop",
+  "date": "2026-11-30",
+  "season": "Autumn",
+  "hemisphere": "Northern",
+  "title": "Soft Lantern Calm",
+  "oils": [
+    "Lavender (Lavandula angustifolia)",
+    "Sweet Marjoram (Origanum majorana)",
+    "Sweet Orange (Citrus sinensis)"
+  ],
+  "formats": {
+    "diffuser": {
+      "drops": {
+        "Lavender": 3,
+        "Sweet Marjoram": 2,
+        "Sweet Orange": 2
+      },
+      "notes": "Run 20–30 min in short bursts while working."
+    },
+    "roller": {
+      "size_ml": 10,
+      "dilution_percent": 2,
+      "drops": {
+        "Lavender": 6,
+        "Sweet Marjoram": 4,
+        "Sweet Orange": 2
+      },
+      "carrier": "fractionated coconut or jojoba"
+    },
+    "spray_optional": {
+      "size_ml": 30,
+      "drops": {
+        "Lavender": 8,
+        "Sweet Marjoram": 4,
+        "Sweet Orange": 4
+      },
+      "base": "distilled water + 95% ethanol",
+      "note": "Shake well before each mist; avoid fabrics."
+    }
+  },
+  "why_it_works": "Herbal-floral lavender and marjoram soften edges while a whisper of orange keeps the mood warm and steady.",
+  "safety": [
+    "Patch test; dilute for skin.",
+    "Avoid eyes/mucosa; keep from children & pets.",
+    "Do not ingest oils.",
+    "Consult a professional if pregnant, nursing, or under care."
+  ],
+  "tags": [
+    "Season:Autumn",
+    "Mood:Calm",
+    "Use:Focus"
+  ]
+}
