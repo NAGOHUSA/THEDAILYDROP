@@ -1,0 +1,54 @@
+{
+  "app": "The Daily Drop",
+  "date": "2026-12-02",
+  "season": "Winter",
+  "hemisphere": "Northern",
+  "title": "Winter Stillpoint Grounding",
+  "oils": [
+    "Myrrh (Commiphora myrrha)",
+    "Cypress (Cupressus sempervirens)",
+    "Wild Orange (Citrus sinensis)"
+  ],
+  "formats": {
+    "diffuser": {
+      "drops": {
+        "Myrrh": 2,
+        "Cypress": 3,
+        "Wild Orange": 2
+      },
+      "notes": "Run 15–20 minutes during settling-in breathwork."
+    },
+    "roller": {
+      "size_ml": 10,
+      "dilution_percent": 2,
+      "drops": {
+        "Myrrh": 2,
+        "Cypress": 3,
+        "Wild Orange": 3
+      },
+      "carrier": "fractionated coconut or jojoba"
+    },
+    "spray_optional": {
+      "size_ml": 30,
+      "drops": {
+        "Myrrh": 4,
+        "Cypress": 6,
+        "Wild Orange": 6
+      },
+      "base": "distilled water + 95% ethanol",
+      "note": "Shake well before each mist; spray away from face."
+    }
+  },
+  "why_it_works": "Myrrh's resinous depth and cypress's clean evergreen steady the breath, while wild orange adds a soft warmth that keeps the blend inviting rather than heavy.",
+  "safety": [
+    "Patch test; dilute for skin.",
+    "Avoid eyes/mucosa; keep from children & pets.",
+    "Do not ingest oils.",
+    "Consult a professional if pregnant, nursing, or under care."
+  ],
+  "tags": [
+    "Season:Winter",
+    "Mood:Grounded",
+    "Use:Meditation/Yoga"
+  ]
+}
