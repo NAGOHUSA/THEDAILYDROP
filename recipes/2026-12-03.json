@@ -1,0 +1,54 @@
+{
+  "app": "The Daily Drop",
+  "date": "2026-12-03",
+  "season": "Winter",
+  "hemisphere": "Northern",
+  "title": "Frostlight Maker's Spark",
+  "oils": [
+    "Spearmint (Mentha spicata)",
+    "Pink Grapefruit (Citrus paradisi)",
+    "Sandalwood (Santalum album)"
+  ],
+  "formats": {
+    "diffuser": {
+      "drops": {
+        "Spearmint": 3,
+        "Pink Grapefruit": 2,
+        "Sandalwood": 1
+      },
+      "notes": "Run 30–45 min while sketching or planning your hobby."
+    },
+    "roller": {
+      "size_ml": 10,
+      "dilution_percent": 2,
+      "drops": {
+        "Spearmint": 4,
+        "Pink Grapefruit": 4,
+        "Sandalwood": 4
+      },
+      "carrier": "fractionated coconut or jojoba"
+    },
+    "spray_optional": {
+      "size_ml": 30,
+      "drops": {
+        "Spearmint": 6,
+        "Pink Grapefruit": 6,
+        "Sandalwood": 3
+      },
+      "base": "distilled water + 95% ethanol",
+      "note": "Shake well before each mist; avoid spraying near face."
+    }
+  },
+  "why_it_works": "Crisp spearmint and bright grapefruit lift focus, while a soft sandalwood base keeps the blend steady—a fresh, winter-lit nudge for creative play.",
+  "safety": [
+    "Patch test; dilute for skin.",
+    "Avoid eyes/mucosa; keep from children & pets.",
+    "Do not ingest oils.",
+    "Consult a professional if pregnant, nursing, or under care."
+  ],
+  "tags": [
+    "Season:Winter",
+    "Mood:Creative",
+    "Use:Hobby"
+  ]
+}
