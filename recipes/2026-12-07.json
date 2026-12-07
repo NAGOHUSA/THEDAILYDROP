@@ -1,0 +1,54 @@
+{
+  "app": "The Daily Drop",
+  "date": "2026-12-07",
+  "season": "Winter",
+  "hemisphere": "Northern",
+  "title": "Snowfall Slumber Drift",
+  "oils": [
+    "Lavender (Lavandula angustifolia)",
+    "Roman Chamomile (Anthemis nobilis)",
+    "Bergamot (Citrus bergamia)"
+  ],
+  "formats": {
+    "diffuser": {
+      "drops": {
+        "Lavender": 3,
+        "Roman Chamomile": 2,
+        "Bergamot": 1
+      },
+      "notes": "Run 20-30 min before bed in a bedroom diffuser."
+    },
+    "roller": {
+      "size_ml": 10,
+      "dilution_percent": 2,
+      "drops": {
+        "Lavender": 6,
+        "Roman Chamomile": 3,
+        "Bergamot": 3
+      },
+      "carrier": "fractionated coconut or jojoba"
+    },
+    "spray_optional": {
+      "size_ml": 30,
+      "drops": {
+        "Lavender": 6,
+        "Roman Chamomile": 3,
+        "Bergamot": 3
+      },
+      "base": "distilled water + 95% ethanol",
+      "note": "Shake well before each use."
+    }
+  },
+  "why_it_works": "Lavender and Roman chamomile bring a soft floral calm, while bergamot adds a gentle citrus lift—an aroma blend that signals wind-down without heaviness.",
+  "safety": [
+    "Patch test; dilute for skin.",
+    "Avoid eyes/mucosa; keep from children & pets.",
+    "Do not ingest oils.",
+    "Consult a professional if pregnant, nursing, or under care."
+  ],
+  "tags": [
+    "Season:Winter",
+    "Mood:Calm",
+    "Use:Bedtime"
+  ]
+}
