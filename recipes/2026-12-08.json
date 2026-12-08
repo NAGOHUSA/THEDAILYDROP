@@ -1,0 +1,54 @@
+{
+  "app": "The Daily Drop",
+  "date": "2026-12-08",
+  "season": "Winter",
+  "hemisphere": "Northern",
+  "title": "Fresh-Home Frostline Reset",
+  "oils": [
+    "Siberian Fir (Abies sibirica)",
+    "Lemon (Citrus limon)",
+    "Tea Tree (Melaleuca alternifolia)"
+  ],
+  "formats": {
+    "diffuser": {
+      "drops": {
+        "Siberian Fir": 2,
+        "Lemon": 2,
+        "Tea Tree": 1
+      },
+      "notes": "Run 30–45 min in a ventilated room while tidying."
+    },
+    "roller": {
+      "size_ml": 10,
+      "dilution_percent": 2,
+      "drops": {
+        "Lemon": 4,
+        "Siberian Fir": 2,
+        "Tea Tree": 1
+      },
+      "carrier": "fractionated coconut or jojoba"
+    },
+    "spray_optional": {
+      "size_ml": 30,
+      "drops": {
+        "Lemon": 4,
+        "Siberian Fir": 3,
+        "Tea Tree": 2
+      },
+      "base": "distilled water + 95% ethanol",
+      "note": "Shake well before each use; spot-test surfaces."
+    }
+  },
+  "why_it_works": "Crisp fir needle and bright lemon evoke clean winter air, while tea tree adds a grounding, just-wiped-down freshness.",
+  "safety": [
+    "Patch test; dilute for skin.",
+    "Avoid eyes/mucosa; keep from children & pets.",
+    "Do not ingest oils.",
+    "Consult a professional if pregnant, nursing, or under care."
+  ],
+  "tags": [
+    "Season:Winter",
+    "Mood:Fresh",
+    "Use:Home reset"
+  ]
+}
