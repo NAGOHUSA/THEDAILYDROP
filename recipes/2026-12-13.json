@@ -1,0 +1,54 @@
+{
+  "app": "The Daily Drop",
+  "date": "2026-12-13",
+  "season": "Winter",
+  "hemisphere": "Northern",
+  "title": "Frosted Atelier Spark",
+  "oils": [
+    "Pink Pepper (Schinus molle)",
+    "Sweet Lime (Citrus aurantifolia)",
+    "Patchouli (Pogostemon cablin)"
+  ],
+  "formats": {
+    "diffuser": {
+      "drops": {
+        "Pink Pepper": 2,
+        "Sweet Lime": 3,
+        "Patchouli": 1
+      },
+      "notes": "Start with these drops; adjust patchouli up for depth if desired."
+    },
+    "roller": {
+      "size_ml": 10,
+      "dilution_percent": 2,
+      "drops": {
+        "Pink Pepper": 2,
+        "Sweet Lime": 4,
+        "Patchouli": 2
+      },
+      "carrier": "fractionated coconut or jojoba"
+    },
+    "spray_optional": {
+      "size_ml": 30,
+      "drops": {
+        "Pink Pepper": 4,
+        "Sweet Lime": 8,
+        "Patchouli": 4
+      },
+      "base": "distilled water + 95% ethanol",
+      "note": "Shake well before each use."
+    }
+  },
+  "why_it_works": "Pink pepper adds a bright, peppery spark, sweet lime lifts with clean citrus, and patchouli grounds the blend—together they support playful, focused creative energy.",
+  "safety": [
+    "Patch test; dilute for skin.",
+    "Avoid eyes/mucosa; keep from children & pets.",
+    "Do not ingest oils.",
+    "Consult a professional if pregnant, nursing, or under care."
+  ],
+  "tags": [
+    "Season:Winter",
+    "Mood:Focused",
+    "Use:Creative hobby"
+  ]
+}
