@@ -1,0 +1,54 @@
+{
+  "app": "The Daily Drop",
+  "date": "2026-12-14",
+  "season": "Winter",
+  "hemisphere": "Northern",
+  "title": "Snowlight Morning Air",
+  "oils": [
+    "Lemon (Citrus limon)",
+    "Eucalyptus Radiata (Eucalyptus radiata)",
+    "Peppermint (Mentha × piperita)"
+  ],
+  "formats": {
+    "diffuser": {
+      "drops": {
+        "Lemon": 3,
+        "Eucalyptus Radiata": 2,
+        "Peppermint": 1
+      },
+      "notes": "Run 30–45 min in a well-ventilated room for a crisp, bright start."
+    },
+    "roller": {
+      "size_ml": 10,
+      "dilution_percent": 2,
+      "drops": {
+        "Lemon": 4,
+        "Eucalyptus Radiata": 3,
+        "Peppermint": 2
+      },
+      "carrier": "fractionated coconut or jojoba"
+    },
+    "spray_optional": {
+      "size_ml": 30,
+      "drops": {
+        "Lemon": 6,
+        "Eucalyptus Radiata": 4,
+        "Peppermint": 2
+      },
+      "base": "distilled water + 95% ethanol",
+      "note": "Shake well before each mist; avoid fabrics and wood."
+    }
+  },
+  "why_it_works": "Zesty lemon lifts the mood while cool eucalyptus-radiata and a whisper of mint add airy, frosty freshness—like opening a window on a bright winter morning.",
+  "safety": [
+    "Patch test; dilute for skin.",
+    "Avoid eyes/mucosa; keep from children & pets.",
+    "Do not ingest oils.",
+    "Consult a professional if pregnant, nursing, or under care."
+  ],
+  "tags": [
+    "Season:Winter",
+    "Mood:Bright",
+    "Use:Morning reset"
+  ]
+}
