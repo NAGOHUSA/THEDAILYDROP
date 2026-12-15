@@ -1,0 +1,54 @@
+{
+  "app": "The Daily Drop",
+  "date": "2026-12-15",
+  "season": "Winter",
+  "hemisphere": "Northern",
+  "title": "Hearthside Reading Glow",
+  "oils": [
+    "Bergamot (Citrus bergamia)",
+    "Cedarwood Atlas (Cedrus atlantica)",
+    "Sweet Marjoram (Origanum majorana)"
+  ],
+  "formats": {
+    "diffuser": {
+      "drops": {
+        "Bergamot": 3,
+        "Cedarwood Atlas": 2,
+        "Sweet Marjoram": 1
+      },
+      "notes": "Run 30–45 min while reading; add 1 drop marjoram if you want a softer herbal edge."
+    },
+    "roller": {
+      "size_ml": 10,
+      "dilution_percent": 2,
+      "drops": {
+        "Bergamot": 4,
+        "Cedarwood Atlas": 3,
+        "Sweet Marjoram": 1
+      },
+      "carrier": "fractionated coconut or jojoba"
+    },
+    "spray_optional": {
+      "size_ml": 30,
+      "drops": {
+        "Bergamot": 6,
+        "Cedarwood Atlas": 4,
+        "Sweet Marjoram": 2
+      },
+      "base": "distilled water + 95% ethanol",
+      "note": "Shake well; mist cushions/curtains, not skin."
+    }
+  },
+  "why_it_works": "Bergamot brightens the air while Atlas cedar adds a dry, woody calm and sweet marjoram softens the blend—an inviting winter reading-nook aroma.",
+  "safety": [
+    "Patch test; dilute for skin.",
+    "Avoid eyes/mucosa; keep from children & pets.",
+    "Do not ingest oils.",
+    "Consult a professional if pregnant, nursing, or under care."
+  ],
+  "tags": [
+    "Season:Winter",
+    "Mood:Cozy",
+    "Use:Reading nook"
+  ]
+}
