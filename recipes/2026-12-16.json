@@ -1,0 +1,54 @@
+{
+  "app": "The Daily Drop",
+  "date": "2026-12-16",
+  "season": "Winter",
+  "hemisphere": "Northern",
+  "title": "Crisp Window Wake-Up",
+  "oils": [
+    "Rosemary (Salvia rosmarinus)",
+    "Grapefruit (Citrus paradisi)",
+    "Cedarwood Virginian (Juniperus virginiana)"
+  ],
+  "formats": {
+    "diffuser": {
+      "drops": {
+        "Rosemary": 3,
+        "Grapefruit": 2,
+        "Cedarwood Virginian": 1
+      },
+      "notes": "Run 15–20 minutes at the start of a work block."
+    },
+    "roller": {
+      "size_ml": 10,
+      "dilution_percent": 2,
+      "drops": {
+        "Rosemary": 3,
+        "Grapefruit": 3,
+        "Cedarwood Virginian": 2
+      },
+      "carrier": "fractionated coconut or jojoba"
+    },
+    "spray_optional": {
+      "size_ml": 30,
+      "drops": {
+        "Rosemary": 4,
+        "Grapefruit": 4,
+        "Cedarwood Virginian": 2
+      },
+      "base": "distilled water + 95% ethanol",
+      "note": "Shake well before misting; avoid spraying toward face."
+    }
+  },
+  "why_it_works": "Cool, herbaceous rosemary and bright grapefruit sharpen the morning air, while a touch of cedarwood grounds the blend for steady desk focus.",
+  "safety": [
+    "Patch test; dilute for skin.",
+    "Avoid eyes/mucosa; keep from children & pets.",
+    "Do not ingest oils.",
+    "Consult a professional if pregnant, nursing, or under care."
+  ],
+  "tags": [
+    "Season:Winter",
+    "Mood:Focused",
+    "Use:Morning Work"
+  ]
+}
