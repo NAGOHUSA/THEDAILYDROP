@@ -1,0 +1,54 @@
+{
+  "app": "The Daily Drop",
+  "date": "2026-12-17",
+  "season": "Winter",
+  "hemisphere": "Northern",
+  "title": "Winter Nightcap Wind-Down",
+  "oils": [
+    "Sweet Marjoram (Origanum majorana)",
+    "Clary Sage (Salvia sclarea)",
+    "Ho Wood (Cinnamomum camphora ct. linalool)"
+  ],
+  "formats": {
+    "diffuser": {
+      "drops": {
+        "Sweet Marjoram": 2,
+        "Clary Sage": 2,
+        "Ho Wood": 1
+      },
+      "notes": "Run 30–45 minutes before bed."
+    },
+    "roller": {
+      "size_ml": 10,
+      "dilution_percent": 2,
+      "drops": {
+        "Sweet Marjoram": 3,
+        "Clary Sage": 3,
+        "Ho Wood": 2
+      },
+      "carrier": "fractionated coconut or jojoba"
+    },
+    "spray_optional": {
+      "size_ml": 30,
+      "drops": {
+        "Sweet Marjoram": 4,
+        "Clary Sage": 4,
+        "Ho Wood": 3
+      },
+      "base": "distilled water + 95% ethanol",
+      "note": "Shake well; mist linens or room."
+    }
+  },
+  "why_it_works": "Herbal-musky marjoram and soft clary sage meet creamy ho wood for a gentle, grounding winter aroma that signals wind-down time.",
+  "safety": [
+    "Patch test; dilute for skin.",
+    "Avoid eyes/mucosa; keep from children & pets.",
+    "Do not ingest oils.",
+    "Consult a professional if pregnant, nursing, or under care."
+  ],
+  "tags": [
+    "Season:Winter",
+    "Mood:Calm",
+    "Use:Evening wind-down"
+  ]
+}
