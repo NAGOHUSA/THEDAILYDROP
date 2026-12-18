@@ -1,0 +1,54 @@
+{
+  "app": "The Daily Drop",
+  "date": "2026-12-18",
+  "season": "Winter",
+  "hemisphere": "Northern",
+  "title": "Tidy Hearth Fresh Start",
+  "oils": [
+    "Copaiba (Copaifera officinalis)",
+    "Sweet Fennel (Foeniculum vulgare)",
+    "Petitgrain (Citrus aurantium)"
+  ],
+  "formats": {
+    "diffuser": {
+      "drops": {
+        "Copaiba": 2,
+        "Sweet Fennel": 1,
+        "Petitgrain": 2
+      },
+      "notes": "Run 20–30 minutes after tidying to freshen the air; add water to fill line."
+    },
+    "roller": {
+      "size_ml": 10,
+      "dilution_percent": 3,
+      "drops": {
+        "Copaiba": 3,
+        "Sweet Fennel": 1,
+        "Petitgrain": 3
+      },
+      "carrier": "fractionated coconut or jojoba"
+    },
+    "spray_optional": {
+      "size_ml": 30,
+      "drops": {
+        "Copaiba": 4,
+        "Sweet Fennel": 1,
+        "Petitgrain": 4
+      },
+      "base": "distilled water + 95% ethanol",
+      "note": "Shake well before each use; mist linens and air, not skin."
+    }
+  },
+  "why_it_works": "Copaiba's soft balsamic warmth grounds the blend, while sweet fennel and petitgrain add a clean, green-fresh lift that lingers lightly after tidying.",
+  "safety": [
+    "Patch test; dilute for skin.",
+    "Avoid eyes/mucosa; keep from children & pets.",
+    "Do not ingest oils.",
+    "Consult a professional if pregnant, nursing, or under care."
+  ],
+  "tags": [
+    "Season:Winter",
+    "Mood:Fresh & Clean",
+    "Use:After Tidying"
+  ]
+}
