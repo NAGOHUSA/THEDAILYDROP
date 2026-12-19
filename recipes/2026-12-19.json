@@ -1,0 +1,54 @@
+{
+  "app": "The Daily Drop",
+  "date": "2026-12-19",
+  "season": "Winter",
+  "hemisphere": "Northern",
+  "title": "Midday Thaw Delight",
+  "oils": [
+    "Tangerine (Citrus reticulata)",
+    "Ylang Ylang (Cananga odorata)",
+    "Juniper Berry (Juniperus communis)"
+  ],
+  "formats": {
+    "diffuser": {
+      "drops": {
+        "Tangerine": 3,
+        "Ylang Ylang": 1,
+        "Juniper Berry": 2
+      },
+      "notes": "Refresh the room for a bright midday lift."
+    },
+    "roller": {
+      "size_ml": 10,
+      "dilution_percent": 2,
+      "drops": {
+        "Tangerine": 4,
+        "Ylang Ylang": 2,
+        "Juniper Berry": 3
+      },
+      "carrier": "fractionated coconut or jojoba"
+    },
+    "spray_optional": {
+      "size_ml": 30,
+      "drops": {
+        "Tangerine": 6,
+        "Ylang Ylang": 2,
+        "Juniper Berry": 4
+      },
+      "base": "distilled water + 95% ethanol",
+      "note": "Shake well before misting."
+    }
+  },
+  "why_it_works": "Tangerine adds sunny citrus sparkle, ylang ylang softens with floral warmth, and juniper berry brings a crisp evergreen lift—bright yet grounded for a winter midday reset.",
+  "safety": [
+    "Patch test; dilute for skin.",
+    "Avoid eyes/mucosa; keep from children & pets.",
+    "Do not ingest oils.",
+    "Consult a professional if pregnant, nursing, or under care."
+  ],
+  "tags": [
+    "Season:Winter",
+    "Mood:Uplifting",
+    "Use:Midday"
+  ]
+}
