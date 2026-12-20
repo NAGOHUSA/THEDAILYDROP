@@ -1,0 +1,54 @@
+{
+  "app": "The Daily Drop",
+  "date": "2026-12-20",
+  "season": "Winter",
+  "hemisphere": "Northern",
+  "title": "Steady Hearth Compass",
+  "oils": [
+    "Frankincense (Boswellia carterii)",
+    "Vetiver (Vetiveria zizanioides)",
+    "Sweet Orange (Citrus sinensis)"
+  ],
+  "formats": {
+    "diffuser": {
+      "drops": {
+        "Frankincense": 3,
+        "Vetiver": 2,
+        "Sweet Orange": 4
+      },
+      "notes": "Diffuse in a warm, grounded corner for steady focus through a busy winter day."
+    },
+    "roller": {
+      "size_ml": 10,
+      "dilution_percent": 2,
+      "drops": {
+        "Frankincense": 4,
+        "Vetiver": 2,
+        "Sweet Orange": 6
+      },
+      "carrier": "fractionated coconut or jojoba"
+    },
+    "spray_optional": {
+      "size_ml": 30,
+      "drops": {
+        "Frankincense": 6,
+        "Vetiver": 4,
+        "Sweet Orange": 8
+      },
+      "base": "distilled water + 95% ethanol",
+      "note": "Shake well before misting around the room."
+    }
+  },
+  "why_it_works": "Frankincense and vetiver lend a quiet, earthy steadiness while sweet orange adds a gentle lift—calm without heaviness on a busy day.",
+  "safety": [
+    "Patch test; dilute for skin.",
+    "Avoid eyes/mucosa; keep from children & pets.",
+    "Do not ingest oils.",
+    "Consult a professional if pregnant, nursing, or under care."
+  ],
+  "tags": [
+    "Season:Winter",
+    "Mood:Calm",
+    "Use:Focus"
+  ]
+}
