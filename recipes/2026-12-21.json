@@ -1,0 +1,54 @@
+{
+  "app": "The Daily Drop",
+  "date": "2026-12-21",
+  "season": "Winter",
+  "hemisphere": "Northern",
+  "title": "Solstice Table Glow",
+  "oils": [
+    "Sweet Orange (Citrus sinensis)",
+    "Cardamom (Elettaria cardamomum)",
+    "Balsam Fir (Abies balsamea)"
+  ],
+  "formats": {
+    "diffuser": {
+      "drops": {
+        "Sweet Orange": 4,
+        "Cardamom": 1,
+        "Balsam Fir": 2
+      },
+      "notes": "Run 30–60 min while guests arrive; refresh as needed."
+    },
+    "roller": {
+      "size_ml": 10,
+      "dilution_percent": 2,
+      "drops": {
+        "Sweet Orange": 6,
+        "Cardamom": 2,
+        "Balsam Fir": 4
+      },
+      "carrier": "fractionated coconut or jojoba"
+    },
+    "spray_optional": {
+      "size_ml": 30,
+      "drops": {
+        "Sweet Orange": 8,
+        "Cardamom": 2,
+        "Balsam Fir": 4
+      },
+      "base": "distilled water + 95% ethanol",
+      "note": "Shake well before misting linens or entryway."
+    }
+  },
+  "why_it_works": "Bright orange lifts the room, warm cardamom adds a spiced welcome, and fir grounds the blend in a wintry, gathering-friendly aroma.",
+  "safety": [
+    "Patch test; dilute for skin.",
+    "Avoid eyes/mucosa; keep from children & pets.",
+    "Do not ingest oils.",
+    "Consult a professional if pregnant, nursing, or under care."
+  ],
+  "tags": [
+    "Season:Winter",
+    "Mood:Cozy",
+    "Use:Gathering"
+  ]
+}
