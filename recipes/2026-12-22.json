@@ -1,0 +1,54 @@
+{
+  "app": "The Daily Drop",
+  "date": "2026-12-22",
+  "season": "Winter",
+  "hemisphere": "Northern",
+  "title": "Solstice Stillness Anchor",
+  "oils": [
+    "Vetiver (Chrysopogon zizanioides)",
+    "Myrrh (Commiphora myrrha)",
+    "Sandalwood (Santalum album)"
+  ],
+  "formats": {
+    "diffuser": {
+      "drops": {
+        "Vetiver": 2,
+        "Myrrh": 2,
+        "Sandalwood": 3
+      },
+      "notes": "Run 15–20 minutes during meditation or yoga."
+    },
+    "roller": {
+      "size_ml": 10,
+      "dilution_percent": 2,
+      "drops": {
+        "Vetiver": 2,
+        "Myrrh": 2,
+        "Sandalwood": 4
+      },
+      "carrier": "fractionated coconut or jojoba"
+    },
+    "spray_optional": {
+      "size_ml": 30,
+      "drops": {
+        "Vetiver": 3,
+        "Myrrh": 3,
+        "Sandalwood": 5
+      },
+      "base": "distilled water + 95% ethanol",
+      "note": "Shake well; mist room or mat before practice."
+    }
+  },
+  "why_it_works": "Earthy vetiver and resinous myrrh settle the mind, while sandalwood's creamy woodiness softens the air—supporting a grounded, inward winter mood.",
+  "safety": [
+    "Patch test; dilute for skin.",
+    "Avoid eyes/mucosa; keep from children & pets.",
+    "Do not ingest oils.",
+    "Consult a professional if pregnant, nursing, or under care."
+  ],
+  "tags": [
+    "Season:Winter",
+    "Mood:Grounded",
+    "Use:Meditation/Yoga"
+  ]
+}
