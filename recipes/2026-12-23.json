@@ -1,0 +1,54 @@
+{
+  "app": "The Daily Drop",
+  "date": "2026-12-23",
+  "season": "Winter",
+  "hemisphere": "Northern",
+  "title": "Candlelit Maker's Muse",
+  "oils": [
+    "Lemongrass (Cymbopogon citratus)",
+    "Cedarwood Atlas (Cedrus atlantica)",
+    "Clary Sage (Salvia sclarea)"
+  ],
+  "formats": {
+    "diffuser": {
+      "drops": {
+        "Lemongrass": 2,
+        "Cedarwood Atlas": 2,
+        "Clary Sage": 1
+      },
+      "notes": "Run for 30–45 minutes during creative sessions; keep water topped up."
+    },
+    "roller": {
+      "size_ml": 10,
+      "dilution_percent": 2,
+      "drops": {
+        "Lemongrass": 2,
+        "Cedarwood Atlas": 2,
+        "Clary Sage": 2
+      },
+      "carrier": "fractionated coconut or jojoba"
+    },
+    "spray_optional": {
+      "size_ml": 30,
+      "drops": {
+        "Lemongrass": 3,
+        "Cedarwood Atlas": 3,
+        "Clary Sage": 2
+      },
+      "base": "distilled water + 95% ethanol",
+      "note": "Shake well; mist workspace lightly, avoid fabrics and electronics."
+    }
+  },
+  "why_it_works": "Bright lemongrass paired with grounding cedarwood and softly clarifying clary sage creates an alert but centered atmosphere—supportive for winter creative flow without overstimulation.",
+  "safety": [
+    "Patch test; dilute for skin.",
+    "Avoid eyes/mucosa; keep from children & pets.",
+    "Do not ingest oils.",
+    "Consult a professional if pregnant, nursing, or under care."
+  ],
+  "tags": [
+    "Season:Winter",
+    "Mood:Focused",
+    "Use:Creative hobby"
+  ]
+}
