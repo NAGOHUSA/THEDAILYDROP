@@ -1,0 +1,54 @@
+{
+  "app": "The Daily Drop",
+  "date": "2026-12-24",
+  "season": "Winter",
+  "hemisphere": "Northern",
+  "title": "Bright Midwinter Morning",
+  "oils": [
+    "Sweet Lime (Citrus aurantifolia)",
+    "Juniper Berry (Juniperus communis)",
+    "Rosemary (Rosmarinus officinalis)"
+  ],
+  "formats": {
+    "diffuser": {
+      "drops": {
+        "Sweet Lime": 3,
+        "Juniper Berry": 2,
+        "Rosemary": 1
+      },
+      "notes": "Run 20–30 minutes for a fresh, airy room."
+    },
+    "roller": {
+      "size_ml": 10,
+      "dilution_percent": 2,
+      "drops": {
+        "Sweet Lime": 4,
+        "Juniper Berry": 3,
+        "Rosemary": 2
+      },
+      "carrier": "fractionated coconut or jojoba"
+    },
+    "spray_optional": {
+      "size_ml": 30,
+      "drops": {
+        "Sweet Lime": 6,
+        "Juniper Berry": 4,
+        "Rosemary": 2
+      },
+      "base": "distilled water + 95% ethanol",
+      "note": "Shake well; mist linens or curtains, not skin."
+    }
+  },
+  "why_it_works": "Sweet lime lifts the senses, juniper adds a cool evergreen crispness, and rosemary brings a clean herbal snap for a bright weekend start.",
+  "safety": [
+    "Patch test; dilute for skin.",
+    "Avoid eyes/mucosa; keep from children & pets.",
+    "Do not ingest oils.",
+    "Consult a professional if pregnant, nursing, or under care."
+  ],
+  "tags": [
+    "Season:Winter",
+    "Mood:Bright",
+    "Use:Morning"
+  ]
+}
