@@ -1,0 +1,54 @@
+{
+  "app": "The Daily Drop",
+  "date": "2026-12-25",
+  "season": "Winter",
+  "hemisphere": "Northern",
+  "title": "Woolen Nook Calm",
+  "oils": [
+    "Balsam Fir (Abies balsamea)",
+    "Lavender (Lavandula angustifolia)",
+    "Cedarwood Virginian (Juniperus virginiana)"
+  ],
+  "formats": {
+    "diffuser": {
+      "drops": {
+        "Balsam Fir": 3,
+        "Lavender": 2,
+        "Cedarwood Virginian": 2
+      },
+      "notes": "Run 30–45 minutes while settling in with a book."
+    },
+    "roller": {
+      "size_ml": 10,
+      "dilution_percent": 2,
+      "drops": {
+        "Balsam Fir": 3,
+        "Lavender": 5,
+        "Cedarwood Virginian": 4
+      },
+      "carrier": "fractionated coconut or jojoba"
+    },
+    "spray_optional": {
+      "size_ml": 30,
+      "drops": {
+        "Balsam Fir": 4,
+        "Lavender": 6,
+        "Cedarwood Virginian": 4
+      },
+      "base": "distilled water + 95% ethanol",
+      "note": "Shake well before misting linens or the air; patch test fabrics."
+    }
+  },
+  "why_it_works": "Balsam fir and cedarwood bring a warm, woody forest quiet, while lavender softens the blend into a cozy reading-nook atmosphere.",
+  "safety": [
+    "Patch test; dilute for skin.",
+    "Avoid eyes/mucosa; keep from children & pets.",
+    "Do not ingest oils.",
+    "Consult a professional if pregnant, nursing, or under care."
+  ],
+  "tags": [
+    "Season:Winter",
+    "Mood:Calm",
+    "Use:Reading nook"
+  ]
+}
