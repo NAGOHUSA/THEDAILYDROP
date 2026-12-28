@@ -1,0 +1,54 @@
+{
+  "app": "The Daily Drop",
+  "date": "2026-12-28",
+  "season": "Winter",
+  "hemisphere": "Northern",
+  "title": "Tidy Thaw Fresh-Air Finish",
+  "oils": [
+    "Eucalyptus Radiata (Eucalyptus radiata)",
+    "Grapefruit (Citrus paradisi)",
+    "Rosemary (Rosmarinus officinalis)"
+  ],
+  "formats": {
+    "diffuser": {
+      "drops": {
+        "Eucalyptus Radiata": 3,
+        "Grapefruit": 2,
+        "Rosemary": 1
+      },
+      "notes": "Run 20–30 min in a well-ventilated room after tidying."
+    },
+    "roller": {
+      "size_ml": 10,
+      "dilution_percent": 2,
+      "drops": {
+        "Eucalyptus Radiata": 2,
+        "Grapefruit": 2,
+        "Rosemary": 1
+      },
+      "carrier": "fractionated coconut or jojoba"
+    },
+    "spray_optional": {
+      "size_ml": 30,
+      "drops": {
+        "Eucalyptus Radiata": 4,
+        "Grapefruit": 4,
+        "Rosemary": 2
+      },
+      "base": "distilled water + 95% ethanol",
+      "note": "Shake well; mist linens/air, not skin."
+    }
+  },
+  "why_it_works": "Crisp eucalyptus and bright grapefruit lift stale air, while a touch of rosemary adds a clean herbal finish.",
+  "safety": [
+    "Patch test; dilute for skin.",
+    "Avoid eyes/mucosa; keep from children & pets.",
+    "Do not ingest oils.",
+    "Consult a professional if pregnant, nursing, or under care."
+  ],
+  "tags": [
+    "Season:Winter",
+    "Mood:Fresh",
+    "Use:Home"
+  ]
+}
