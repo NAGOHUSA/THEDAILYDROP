@@ -1,0 +1,53 @@
+{
+  "app": "The Daily Drop",
+  "date": "2026-12-29",
+  "season": "Winter",
+  "hemisphere": "Northern",
+  "title": "Midday Ember Lift",
+  "oils": [
+    "Sweet Orange (Citrus sinensis)",
+    "Pink Grapefruit (Citrus paradisi)",
+    "Spearmint (Mentha spicata)"
+  ],
+  "formats": {
+    "diffuser": {
+      "drops": {
+        "Sweet Orange": 3,
+        "Pink Grapefruit": 2,
+        "Spearmint": 1
+      },
+      "notes": "Diffuse 20–30 minutes midday for a bright, clean lift."
+    },
+    "roller": {
+      "size_ml": 10,
+      "dilution_percent": 2,
+      "drops": {
+        "Sweet Orange": 4,
+        "Pink Grapefruit": 2,
+        "Spearmint": 1
+      },
+      "carrier": "fractionated coconut or jojoba"
+    },
+    "spray_optional": {
+      "size_ml": 30,
+      "drops": {
+        "Sweet Orange": 6,
+        "Pink Grapefruit": 4
+      },
+      "base": "distilled water + 95% ethanol",
+      "note": "Shake well before misting into the air."
+    }
+  },
+  "why_it_works": "Citrus notes bring a cheerful, sunny lift while a touch of spearmint adds crisp freshness—ideal for a winter midday reset.",
+  "safety": [
+    "Patch test; dilute for skin.",
+    "Avoid eyes/mucosa; keep from children & pets.",
+    "Do not ingest oils.",
+    "Consult a professional if pregnant, nursing, or under care."
+  ],
+  "tags": [
+    "Season:Winter",
+    "Mood:Uplifting",
+    "Use:Midday"
+  ]
+}
