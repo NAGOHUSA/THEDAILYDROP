@@ -1,0 +1,54 @@
+{
+  "app": "The Daily Drop",
+  "date": "2026-12-30",
+  "season": "Winter",
+  "hemisphere": "Northern",
+  "title": "Steady Snowfall Stillness",
+  "oils": [
+    "Lavender (Lavandula angustifolia)",
+    "Bergamot (Citrus bergamia)",
+    "Cedarwood Atlas (Cedrus atlantica)"
+  ],
+  "formats": {
+    "diffuser": {
+      "drops": {
+        "Lavender": 3,
+        "Bergamot": 2,
+        "Cedarwood Atlas": 1
+      },
+      "notes": "Diffuse during focused work; refresh every 3–4 hours."
+    },
+    "roller": {
+      "size_ml": 10,
+      "dilution_percent": 2,
+      "drops": {
+        "Lavender": 4,
+        "Bergamot": 3,
+        "Cedarwood Atlas": 2
+      },
+      "carrier": "fractionated coconut or jojoba"
+    },
+    "spray_optional": {
+      "size_ml": 30,
+      "drops": {
+        "Lavender": 6,
+        "Bergamot": 4,
+        "Cedarwood Atlas": 3
+      },
+      "base": "distilled water + 95% ethanol",
+      "note": "Shake well before misting; avoid fabrics."
+    }
+  },
+  "why_it_works": "Lavender and bergamot soften tension while Atlas cedarwood adds a warm, grounding anchor—calm without heaviness for a busy winter day.",
+  "safety": [
+    "Patch test; dilute for skin.",
+    "Avoid eyes/mucosa; keep from children & pets.",
+    "Do not ingest oils.",
+    "Consult a professional if pregnant, nursing, or under care."
+  ],
+  "tags": [
+    "Season:Winter",
+    "Mood:Calm",
+    "Use:Focus"
+  ]
+}
