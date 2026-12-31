@@ -1,0 +1,54 @@
+{
+  "app": "The Daily Drop",
+  "date": "2026-12-31",
+  "season": "Winter",
+  "hemisphere": "Northern",
+  "title": "New Year's Eve Table Glow",
+  "oils": [
+    "Mandarin (Citrus reticulata)",
+    "Clary Sage (Salvia sclarea)",
+    "Patchouli (Pogostemon cablin)"
+  ],
+  "formats": {
+    "diffuser": {
+      "drops": {
+        "Mandarin": 4,
+        "Clary Sage": 2,
+        "Patchouli": 1
+      },
+      "notes": "Run 30–45 minutes before guests arrive; top up with 2 drops mandarin mid-evening."
+    },
+    "roller": {
+      "size_ml": 10,
+      "dilution_percent": 2,
+      "drops": {
+        "Mandarin": 7,
+        "Clary Sage": 4,
+        "Patchouli": 1
+      },
+      "carrier": "fractionated coconut or jojoba"
+    },
+    "spray_optional": {
+      "size_ml": 30,
+      "drops": {
+        "Mandarin": 10,
+        "Clary Sage": 5,
+        "Patchouli": 2
+      },
+      "base": "distilled water + 95% ethanol",
+      "note": "Shake well before each mist; test on fabrics first."
+    }
+  },
+  "why_it_works": "Bright mandarin lifts the room while soft clary sage and earthy patchouli add a grounded, welcoming warmth for mingling.",
+  "safety": [
+    "Patch test; dilute for skin.",
+    "Avoid eyes/mucosa; keep from children & pets.",
+    "Do not ingest oils.",
+    "Consult a professional if pregnant, nursing, or under care."
+  ],
+  "tags": [
+    "Season:Winter",
+    "Mood:Warm",
+    "Use:Gathering"
+  ]
+}
