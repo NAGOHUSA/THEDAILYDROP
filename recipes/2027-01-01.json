@@ -1,0 +1,54 @@
+{
+  "app": "The Daily Drop",
+  "date": "2027-01-01",
+  "season": "Winter",
+  "hemisphere": "Northern",
+  "title": "Winter Dusk Wind-Down",
+  "oils": [
+    "Sweet Orange (Citrus sinensis)",
+    "Ho Wood (Cinnamomum camphora ct. linalool)",
+    "Eucalyptus Radiata (Eucalyptus radiata)"
+  ],
+  "formats": {
+    "diffuser": {
+      "drops": {
+        "Sweet Orange": 3,
+        "Ho Wood": 2,
+        "Eucalyptus Radiata": 1
+      },
+      "notes": "Add to diffuser before bed for a soft, settling aroma."
+    },
+    "roller": {
+      "size_ml": 10,
+      "dilution_percent": 2,
+      "drops": {
+        "Sweet Orange": 4,
+        "Ho Wood": 4,
+        "Eucalyptus Radiata": 2
+      },
+      "carrier": "fractionated coconut or jojoba"
+    },
+    "spray_optional": {
+      "size_ml": 30,
+      "drops": {
+        "Sweet Orange": 6,
+        "Ho Wood": 4,
+        "Eucalyptus Radiata": 2
+      },
+      "base": "distilled water + 95% ethanol",
+      "note": "Shake well before misting linens or room."
+    }
+  },
+  "why_it_works": "Sweet orange offers gentle warmth, ho wood brings soft woodiness, and a hint of eucalyptus radiata clears the air for a calm evening transition.",
+  "safety": [
+    "Patch test; dilute for skin.",
+    "Avoid eyes/mucosa; keep from children & pets.",
+    "Do not ingest oils.",
+    "Consult a professional if pregnant, nursing, or under care."
+  ],
+  "tags": [
+    "Season:Winter",
+    "Mood:Calm",
+    "Use:Evening wind-down"
+  ]
+}
